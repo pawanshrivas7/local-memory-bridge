@@ -1,7 +1,6 @@
 name: Installed-client verification report
 description: Report a successful or failed synthetic verification with an installed MCP client
 title: "[Verification]: "
-labels: [verification]
 body:
   - type: markdown
     attributes:
